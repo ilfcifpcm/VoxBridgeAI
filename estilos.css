@@ -1,0 +1,131 @@
+
+body, .gradio-container {
+    background: #0b1120 !important;
+    color: #f1f5f9 !important;
+    font-family: Arial, sans-serif;
+}
+
+.gradio-container {
+    max-width: 1200px !important;
+    margin: auto !important;
+}
+
+.cabecera {
+    background: linear-gradient(135deg, #111827, #172d4d);
+    padding: 35px 20px;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.cabecera h1 {
+    font-size: 42px;
+    color: #f8fafc;
+    margin: 0;
+}
+
+.cabecera h1 span {
+    color: #60a5fa;
+}
+
+.cabecera p {
+    color: #94a3b8;
+    font-size: 17px;
+}
+
+.idiomas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.idioma {
+    background: #1e293b;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+.flecha {
+    color: #60a5fa;
+    font-size: 24px;
+}
+
+.privacidad {
+    color: #34d399;
+    font-size: 13px;
+}
+
+.panel {
+    background: #111c30 !important;
+    border: 1px solid #334155 !important;
+    border-radius: 16px !important;
+    padding: 22px !important;
+}
+
+.titulo-panel {
+    color: #60a5fa;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+#btn-traducir {
+    background: #2563eb !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: bold;
+    min-height: 45px;
+    transition: background 0.2s;
+}
+
+#btn-traducir:hover {
+    background: #1d4ed8 !important;
+}
+
+#btn-limpiar {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #334155 !important;
+    border-radius: 10px !important;
+    transition: background 0.2s;
+}
+
+#btn-limpiar:hover {
+    background: #334155 !important;
+}
+
+#rendimiento {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.pie {
+    text-align: center;
+    color: #94a3b8;
+    border-top: 1px solid #334155;
+    padding: 20px;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.pie strong {
+    color: #60a5fa;
+}
+
+@media (max-width: 600px) {
+    .cabecera h1 {
+        font-size: 30px;
+    }
+
+    .panel {
+        padding: 12px !important;
+    }
+}

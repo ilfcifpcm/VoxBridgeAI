@@ -1,0 +1,9 @@
+gradio>=4.44,<7
+transformers>=5.3,<6
+huggingface-hub>=1.0,<2
+torch>=2.7
+accelerate
+sentencepiece
+sacremoses
+soundfile
+scipy
