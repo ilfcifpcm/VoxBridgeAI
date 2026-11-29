@@ -1,7 +1,5 @@
 # VoxBridge AI
 
-**Tu voz, sin fronteras.**
-
 VoxBridge AI es una aplicación de traducción de voz del inglés al español mediante modelos de inteligencia artificial de Hugging Face y una interfaz desarrollada con Gradio.
 
 ## Funcionalidades
